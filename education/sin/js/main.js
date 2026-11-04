@@ -4,7 +4,7 @@ const PAYMENT_CEDULA = "V-14.831.133";
 const PAYMENT_TEL = "0414-217-8738";
 const CELLPHONE = "+58 0414-217-8738";
 
-const BINANCE_ID = "00000000";
+const BINANCE_ID = "85461113";
 const BINANCE_MAIL = "shaday2081@gmail.com";
 
 document.getElementById("pm-banco").textContent = PAYMENT_BANK;
